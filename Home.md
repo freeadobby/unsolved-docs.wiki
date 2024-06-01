@@ -1,7 +1,5 @@
-# Project 'unsolved' by Team 'adobby'
-### Soongsil University School of Software Software Contest Exhibiton
-
 #### Information
+- Soongsil University School of Software Software Contest Exhibiton
 - Project: unsolved
 - Team: adobby
 - Teamates
