@@ -1,7 +1,3 @@
-# Code Standard for 'Unsolved'
-Giyu Kim <br>
-2024.06.01
-
 ## Basic Principle
 1. 가독을 최우선으로 한다 -> 코드가 레퍼런스 문서를 대신할 수 있어야한다
 2. 예외가 발생하였을 경우 최대한 빨리 assert 또는 오류가 발생하도록 코드를 작성한다
