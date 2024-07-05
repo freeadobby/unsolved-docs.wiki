@@ -1,10 +1,3 @@
-## Information
-| URL |
-|:---|
-|https://unsolved.adobby.gyk.kr
-
-## User
-
 ### Login
 유저 로그인
 #### Information
@@ -141,40 +134,6 @@ Type: JSON
 |:---|:---|:---|
 | accessToken | String | JWT Access Token |
 | refreshToken | String | UUID Refresh Token |
-<br>
-
------- 
-
-
-
-
-
-
-
-### Lorem Ipsum
-Lorem Ipsums
-#### Information
-| Method | Path | Authentication | Permission |
-|:---|:---|:---|:---|
-#### request
-##### Header
-| Key | Type | Description | Optional |
-|:---|:---|:---|:---:|
-##### Params
-| Key | Type | Description | Optional |
-|:---|:---|:---|:---:|
-##### Query
-| Key | Type | Description | Optional |
-|:---|:---|:---|:---:|
-##### Body
-Type: Lorem Ipsum
-| Key | Type | Description | Optional |
-|:---|:---|:---|:---:|
-#### Response
-##### Body
-Type: Lorem Ipsum
-| Key | Type | Description |
-|:---|:---|:---|
 <br>
 
 ------ 
