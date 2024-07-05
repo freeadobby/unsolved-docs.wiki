@@ -20,6 +20,7 @@
 
 ## RestAPIs Reference
 ### [Backend Service][wiki-restapis-backend_service]
+
 <details>
     <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user">User</a></summary>
     <ul>
@@ -30,6 +31,11 @@
         <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user#refresh-token">Refresh Token</a></li>
     </ul>
 </details>
+
+<details>
+    <summary>UserExtend</summary>
+</details>
+
 <details>
     <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem">Problem</a></summary>
     <ul>
@@ -41,4 +47,21 @@
     </ul>
 </details>
 
+<details>
+    <summary>Problem Tag</summary>
+</details>
+
+<details>
+    <summary>Problem Comment</summary>
+</details>
+
+<details>
+    <summary>Problem Solve</summary>
+</details>
+
+
 [wiki-restapis-backend_service]:https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-main
+
+
+### AI Service
+
