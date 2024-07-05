@@ -31,13 +31,13 @@
     </ul>
 </details>
 <details>
-    <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-roblem">Problem</a></summary>
+    <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem">Problem</a></summary>
     <ul>
-        <li><a href="">get Problem by id (Single)</a></li>
-        <li><a href="">get Problems by id (Multiple id range)</a></li>
-        <li><a href="">create Problem</a></li>
-        <li><a href="">delete Problem</a></li>
-        <li><a href="">update Problem</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem#get-problem-by-id-single">get Problem by id (Single)</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem#get-problems-by-id-multiple-id-range">get Problems by id (Multiple id range)</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem#create-problem">create Problem</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem#delete-problem">delete Problem</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-problem#update-problem">update Problem</a></li>
     </ul>
 </details>
 
