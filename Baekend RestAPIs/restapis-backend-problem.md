@@ -1,3 +1,44 @@
+## get Problem List by id range
+id 범위로 문제 리스트 가져오기
+### Information
+| Method | Path | Authentication | Permission |
+|:---|:---|:---|:---|
+| GET | /v1/problems |  |  |
+### request
+#### Query
+| Key | Type | Description | Optional |
+|:---|:---|:---|:---:|
+| fromId | Long | 시작 ID | False |
+| toId | Long | 끝 ID | True(-1) |
+### Response
+#### Body
+Type: JSON
+| Key | Type | Description |
+|:---|:---|:---|
+| count | Long | 응답 문제 수 |
+| problemList | ProblemsElementDTO[] | 문제 리스트 |
+
+* ProblemsElementDTO  
+    Type: JSON
+    | Key | Type | Description |
+    |:---|:---|:---|
+    | id | Long | 문제 번호 |
+    | title | String | 제목 |
+    | level | Integer | 자체 문제 등급 |
+    | tags | ProblemTagDTO[] | 문제 태그 |
+
+    * ProblemTagDTO  
+        Type: JSON
+        | Key | Type | Description |
+        |:---|:---|:---|
+        | id | Integer | 태그 번호 |
+        | idBOJ | Integer | BOJ 태그 ID |
+        | idSolvedAC | String | Solved.AC 태그 ID |
+        | name | String | 이름 |
+<br>
+
+------ 
+
 ## get Problem by id (Single)
 단일 id로 문제 가져오기
 ### Information
@@ -14,47 +55,10 @@
 Type: JSON
 | Key | Type | Description |
 |:---|:---|:---|
-| id | Long | 문제 번호 |
-| title | String | 제목 |
-| acceptedUserCount | Long | 문제를 푼 사람 수 |
-| isSprout | Boolean | 새싹 문제 여부 |
-| levelCustom | Integer | 자체 문제 등급 |
-| levelSolvedAC | Integer | Solved.AC 문제 등급 |
-| tags | ProblemTagDTO[] | 문제 태그 |
+| count | Long | 응답 문제 수 |
+| problemList | ProblemDetailDTO[] | 문제 리스트 |
 
-* ProblemTagDTO  
-    Type: JSON
-    | Key | Type | Description |
-    |:---|:---|:---|
-    | id | Integer | 태그 번호 |
-    | idBOJ | Integer | BOJ 태그 ID |
-    | idSolvedAC | String | Solved.AC 태그 ID |
-    | name | String | 이름 |
-
-<br>
-
------- 
-
-## get Problems by id (Multiple id range)
-id 범위로 문제 가져오기
-### Information
-| Method | Path | Authentication | Permission |
-|:---|:---|:---|:---|
-| GET | /v1/problem |  |  |
-### request
-#### Query
-| Key | Type | Description | Optional |
-|:---|:---|:---|:---:|
-| fromId | Long | 시작 ID | False |
-| toId | Long | 끝 ID | True(-1) |
-### Response
-#### Body
-Type: JSON
-| Key | Type | Description |
-|:---|:---|:---|
-| problemList | ProblemListElementDTO[] | 문제 리스트 |
-
-* ProblemListElementDTO  
+* ProblemDetailDTO
     Type: JSON
     | Key | Type | Description |
     |:---|:---|:---|
@@ -74,6 +78,97 @@ Type: JSON
         | idBOJ | Integer | BOJ 태그 ID |
         | idSolvedAC | String | Solved.AC 태그 ID |
         | name | String | 이름 |
+
+<br>
+
+------ 
+
+## get Problem by id (Range)
+id 범위로 문제 가져오기
+### Information
+| Method | Path | Authentication | Permission |
+|:---|:---|:---|:---|
+| GET | /v1/problem |  |  |
+### request
+#### Query
+| Key | Type | Description | Optional |
+|:---|:---|:---|:---:|
+| fromId | Long | 문제 시작 번호 | False |
+| toId | Long | 문제 끝 번호 | True(-1) |
+### Response
+#### Body
+Type: JSON
+| Key | Type | Description |
+|:---|:---|:---|
+| count | Long | 응답 문제 수 |
+| problemList | ProblemDetailDTO[] | 문제 리스트 |
+
+* ProblemDetailDTO
+    Type: JSON
+    | Key | Type | Description |
+    |:---|:---|:---|
+    | id | Long | 문제 번호 |
+    | title | String | 제목 |
+    | acceptedUserCount | Long | 문제를 푼 사람 수 |
+    | isSprout | Boolean | 새싹 문제 여부 |
+    | levelCustom | Integer | 자체 문제 등급 |
+    | levelSolvedAC | Integer | Solved.AC 문제 등급 |
+    | tags | ProblemTagDTO[] | 문제 태그 |
+
+    * ProblemTagDTO  
+        Type: JSON
+        | Key | Type | Description |
+        |:---|:---|:---|
+        | id | Integer | 태그 번호 |
+        | idBOJ | Integer | BOJ 태그 ID |
+        | idSolvedAC | String | Solved.AC 태그 ID |
+        | name | String | 이름 |
+
+<br>
+
+------ 
+
+## get Problem by id (List)
+id 리스트로 문제 가져오기
+### Information
+| Method | Path | Authentication | Permission |
+|:---|:---|:---|:---|
+| GET | /v1/problem |  |  |
+### request
+#### Body
+Typee: JSON
+| Key | Type | Description |
+|:---|:---|:---|
+| problemIds | Long[] | 문제 ID 리스트 |
+### Response
+#### Body
+Type: JSON
+| Key | Type | Description |
+|:---|:---|:---|
+| count | Long | 응답 문제 수 |
+| problemList | ProblemDetailDTO[] | 문제 리스트 |
+
+* ProblemDetailDTO
+    Type: JSON
+    | Key | Type | Description |
+    |:---|:---|:---|
+    | id | Long | 문제 번호 |
+    | title | String | 제목 |
+    | acceptedUserCount | Long | 문제를 푼 사람 수 |
+    | isSprout | Boolean | 새싹 문제 여부 |
+    | levelCustom | Integer | 자체 문제 등급 |
+    | levelSolvedAC | Integer | Solved.AC 문제 등급 |
+    | tags | ProblemTagDTO[] | 문제 태그 |
+
+    * ProblemTagDTO  
+        Type: JSON
+        | Key | Type | Description |
+        |:---|:---|:---|
+        | id | Integer | 태그 번호 |
+        | idBOJ | Integer | BOJ 태그 ID |
+        | idSolvedAC | String | Solved.AC 태그 ID |
+        | name | String | 이름 |
+
 <br>
 
 ------ 
