@@ -1,24 +1,24 @@
-### Lorem Ipsum
+## Lorem Ipsum
 Lorem Ipsums
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
-#### request
-##### Header
+### request
+#### Header
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
-##### Params
+#### Params
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
-##### Query
+#### Query
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
-##### Body
+#### Body
 Type: Lorem Ipsum
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
-#### Response
-##### Body
+### Response
+#### Body
 Type: Lorem Ipsum
 | Key | Type | Description |
 |:---|:---|:---|

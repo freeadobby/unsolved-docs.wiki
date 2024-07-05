@@ -1,18 +1,18 @@
-### Login
+## Login
 유저 로그인
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
 | POST | /v1/user/login |  |  |
-#### request
-##### Body
+### request
+#### Body
 Type: JSON
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | email | String | 이메일 주소 | True |
 | password | String | 비밀번호 | True |
-#### Response
-##### Body
+### Response
+#### Body
 Type: JSON
 | Key | Type | Description |
 |:---|:---|:---|
@@ -32,39 +32,39 @@ Type: JSON
 
 ------ 
 
-### Logout
+## Logout
 유저 로그아웃
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
 | POST | /v1/user/logout | Bearer Token | USER |
-#### request
-##### Header
+### request
+#### Header
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | Authorization | Bearer {accessToken} | 유저 인증 키 | False |
-##### Body
+#### Body
 Type: JSON
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | email | String | 이메일 | False |
 | accessToken | String | JWT Access Token | False |
-#### Response
-##### Body
+### Response
+#### Body
 Type: Boolean
 
 <br>
 
 ------ 
 
-### Register
+## Register
 유저 등록
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
 | POST | /v1/uesr |  |  |
-#### request
-##### Body
+### request
+#### Body
 Type: JSON
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
@@ -72,32 +72,32 @@ Type: JSON
 | username | String | 사용자 이름 | False |
 | password | String | 비밀번호 | False |
 | baekjoon | String | 백준 아이디 | True |
-#### Response
-##### Body
+### Response
+#### Body
 Type: Boolean
 <br>
 
 ------ 
 
-### get User Information
+## get User Information
 사용자 정보 가져오기<br>
 USER 권한은 본인 정보만 리턴<br>
 ADMIN 권한 사용자는 다른 계정도 리턴
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
 | GET | /v1/user | Bearer Token | USER / ADMIN |
-#### request
-##### Header
+### request
+#### Header
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | Authorization | Bearer {accessToken} | False |
-##### Query
+#### Query
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | email | String | 이메일 | True |
-#### Response
-##### Body
+### Response
+#### Body
 Type: JSON
 | Key | Type | Description |
 |:---|:---|:---|
@@ -110,25 +110,25 @@ Type: JSON
 
 ------ 
 
-### Refresh Token
+## Refresh Token
 사용자 액세스 토큰 재발행
-#### Information
+### Information
 | Method | Path | Authentication | Permission |
 |:---|:---|:---|:---|
 | GET | /v1/user/token | Bearer Token | USER |
-#### request
-##### Header
+### request
+#### Header
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | Authorization | String | Bearer {accessToken} | False |
-##### Body
+#### Body
 Type: JSON
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | accessToken | String | JWT Access Token | False |
 | refreshToken | String | UUID Refresh Token | False |
-#### Response
-##### Body
+### Response
+#### Body
 Type: JSON
 | Key | Type | Description |
 |:---|:---|:---|

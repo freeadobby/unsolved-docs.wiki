@@ -18,7 +18,7 @@
     </ul>
 </details>
 
-## RestAPIs
+## RestAPIs Reference
 ### [Backend Service][wiki-restapis-backend_service]
 <details>
     <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user">User</a></summary>
@@ -28,6 +28,16 @@
         <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user#register">Register</a></li>
         <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user#get-user-information">get User Information</a></li>
         <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-user#refresh-token">Refresh Token</a></li>
+    </ul>
+</details>
+<details>
+    <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapis-backend-roblem">Problem</a></summary>
+    <ul>
+        <li><a href="">get Problem by id (Single)</a></li>
+        <li><a href="">get Problems by id (Multiple id range)</a></li>
+        <li><a href="">create Problem</a></li>
+        <li><a href="">delete Problem</a></li>
+        <li><a href="">update Problem</a></li>
     </ul>
 </details>
 
