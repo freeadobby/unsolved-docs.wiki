@@ -19,9 +19,16 @@
 </details>
 
 ## RestAPIs
+### [Backend Service][wiki-restapis-backend_service]
 <details>
-    <summary><a href="">Backend Service</a></summary>
+    <summary><a href="">User</a></summary>
     <ul>
-        <li><a href="">User</a></li>
+        <li><a href="">Login</a></li>
+        <li><a href="">Logout</a></li>
+        <li><a href="">Register</a></li>
+        <li><a href="">get User Information</a></li>
+        <li><a href="">Refresh Token</a></li>
     </ul>
 </details>
+
+[wiki-restapis-backend_service]:#
