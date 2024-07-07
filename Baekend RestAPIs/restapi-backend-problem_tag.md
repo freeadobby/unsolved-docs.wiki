@@ -6,7 +6,7 @@
 | GET | /tag |  |  |
 ### request
 #### Body
-Type: Lorem Ipsum
+Type: JSON
 | Key | Type | Description | Optional |
 |:---|:---|:---|:---:|
 | id | Integer | 태그 ID | True(null) |

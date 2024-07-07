@@ -48,7 +48,12 @@
 </details>
 
 <details>
-    <summary>Problem Tag</summary>
+    <summary><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapi-backend-problem_tag">Problem Tag</a></summary>
+    <ul>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapi-backend-problem_tag#get-problem-tag">get Problem Tag</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapi-backend-problem_tag#create-problem-tag">create Problem Tag</a></li>
+        <li><a href="https://github.com/freeadobby/unsolved-docs/wiki/restapi-backend-problem_tag#delete-problem-tag">delete Problem Tag</a></li>
+    </ul>
 </details>
 
 <details>
